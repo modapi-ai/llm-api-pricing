@@ -170,7 +170,7 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `kimi-k2.6` | $0.95 | $4 |
 | `kimi-k2.7-code` | $0.95 | $4 |
 | `kimi-k3` | $3 | $15 |
-| `kimi-k3.1-pro` | $2 | $10 |
+| `kimi-k3.1-pro` | $4.2 | $21 |
 
 ### Google
 
@@ -193,7 +193,7 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `deepseek-v3-1` | $0.7429 | $2.229 |
 | `deepseek-v4-pro` | $1.32 | $3.96 |
 | `deepseek-v4-pro-0813` | $1.32 | $3.96 |
-| `deepseek-v4.1-flash` | $0.3 | $1.2 |
+| `deepseek-v4.1-flash` | $0.63 | $2.52 |
 
 ### MiniMax
 

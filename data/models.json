@@ -250,9 +250,9 @@
   {
    "vendor": "DeepSeek",
    "model": "deepseek-v4.1-flash",
-   "input": 0.3,
-   "output": 1.2,
-   "updated": "2026-11-22"
+   "input": 0.63,
+   "output": 2.52,
+   "updated": "2026-12-01"
   },
   {
    "vendor": "Google",
@@ -355,9 +355,9 @@
   {
    "vendor": "Moonshot (Kimi)",
    "model": "kimi-k3.1-pro",
-   "input": 2.0,
-   "output": 10.0,
-   "updated": "2026-11-22"
+   "input": 4.2,
+   "output": 21.0,
+   "updated": "2026-12-01"
   },
   {
    "vendor": "OpenAI",
