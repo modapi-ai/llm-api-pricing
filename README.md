@@ -21,21 +21,15 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 <!-- pricing:start -->
 ### OpenAI
 
-57 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+50 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
-| `gpt-3.5-turbo` | $1.05 | $3.15 |
-| `gpt-3.5-turbo-0125` | $1.086 | $3.257 |
-| `gpt-3.5-turbo-1106` | $1 | $2 |
-| `gpt-4-1106-preview` | $10 | $30 |
-| `gpt-4-turbo` | $21 | $63 |
-| `gpt-4-turbo-2024-04-09` | $21 | $63 |
 | `gpt-4.1` | $2 | $8 |
 | `gpt-4.1-2025-04-14` | $2 | $8 |
 | `gpt-4.1-mini` | $0.4 | $1.6 |
 | `gpt-4.1-mini-2025-04-14` | $0.4 | $1.6 |
-| `gpt-4.1-nano` | $0.1 | $0.4 |
+| `gpt-4.1-nano` | $0.21 | $0.84 |
 | `gpt-4.1-nano-2025-04-14` | $0.1 | $0.4 |
 | `gpt-4o` | $2.5 | $10 |
 | `gpt-4o-2024-05-13` | $5 | $15 |
@@ -55,16 +49,16 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `gpt-5.1-2025-11-13` | $1.25 | $10 |
 | `gpt-5.2` | $1.75 | $14 |
 | `gpt-5.4` | $2.5 | $15 |
-| `gpt-5.4-mini` | $0.75 | $4.5 |
-| `gpt-5.4-mini-2026-03-17` | $0.75 | $4.5 |
+| `gpt-5.4-mini` | $1.575 | $9.45 |
+| `gpt-5.4-mini-2026-03-17` | $1.575 | $9.45 |
 | `gpt-5.4-nano` | $0.2 | $1.25 |
 | `gpt-5.4-nano-2026-03-17` | $0.42 | $2.625 |
 | `gpt-5.4-pro` | $63 | $378 |
 | `gpt-5.4-pro-2026-03-05` | $63 | $378 |
 | `gpt-5.5` | $5 | $30 |
 | `gpt-5.5-pro` | $63 | $378 |
-| `gpt-5.6-luna` | $0.2 | $1.2 |
-| `gpt-5.6-sol` | $4 | $20 |
+| `gpt-5.6-luna` | $0.42 | $2.52 |
+| `gpt-5.6-sol` | $5 | $30 |
 | `gpt-5.6-terra` | $2 | $12 |
 | `gpt-6-astra` | $10 | $50 |
 | `gpt-6-luna` | $0.21 | $1.05 |
@@ -73,7 +67,6 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `gpt-6.1-terra` | $2.1 | $10.5 |
 | `gpt-6.2-astra` | $8 | $40 |
 | `gpt-6.2-sol` | $2 | $10 |
-| `gpt-chat-latest` | $2.316 | $13.9 |
 | `o1` | $15 | $60 |
 | `o1-2024-12-17` | $15 | $60 |
 | `o3` | $2 | $8 |
@@ -119,7 +112,7 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `claude-fable-5-2` | $8 | $40 |
 | `claude-haiku-4-5-20251001` | $1 | $5 |
 | `claude-haiku-5-5` | $0.1 | $0.5 |
-| `claude-opus-4-5-20251101` | $5 | $25 |
+| `claude-opus-4-5-20251101` | $10.5 | $52.5 |
 | `claude-opus-4-6` | $5 | $25 |
 | `claude-opus-4-7` | $5 | $25 |
 | `claude-opus-4-8` | $5 | $25 |
@@ -131,33 +124,17 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 
 ### Zhipu (GLM)
 
-9 models · live prices: [modapi.ai/pricing?search=glm](https://modapi.ai/pricing?search=glm&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+7 models · live prices: [modapi.ai/pricing?search=glm](https://modapi.ai/pricing?search=glm&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
 | `glm-4-airx` | $1.477 | $5.907 |
-| `glm-4-flash` | $0.0848 | $0.3392 |
 | `glm-4-long` | $0.1477 | $0.5907 |
-| `glm-4.5-air` | $0.1181 | $0.2953 |
 | `glm-5` | $1.24 | $5.582 |
 | `glm-5.1` | $0.886 | $3.544 |
 | `glm-5.2` | $1.4 | $4.4 |
 | `glm-5.3` | $1.4 | $4.4 |
 | `glm-5.3-flash` | $0.15 | $0.5 |
-
-### xAI
-
-7 models · live prices: [modapi.ai/pricing?search=grok](https://modapi.ai/pricing?search=grok&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `grok-4` | $3 | $15 |
-| `grok-4-20-non-reasoning` | $2.625 | $5.25 |
-| `grok-4-20-reasoning` | $2.625 | $5.25 |
-| `grok-4.3` | $1.25 | $2.5 |
-| `grok-4.5` | $2 | $6 |
-| `grok-4.6` | $2 | $6 |
-| `grok-4.7` | $2 | $6 |
 
 ### Moonshot (Kimi)
 
@@ -172,17 +149,17 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `kimi-k3` | $3 | $15 |
 | `kimi-k3.1-pro` | $4.2 | $21 |
 
-### Google
+### xAI
 
-5 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+5 models · live prices: [modapi.ai/pricing?search=grok](https://modapi.ai/pricing?search=grok&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
-| `gemini-3.8-flash` | $0.75 | $3.75 |
-| `gemini-4-argon` | $4 | $20 |
-| `gemini-4-carbon` | $2 | $10 |
-| `gemini-4-hydrogen` | $1.5 | $7.5 |
-| `gemini-4-neon` | $3 | $15 |
+| `grok-4` | $3 | $15 |
+| `grok-4.3` | $1.25 | $2.5 |
+| `grok-4.5` | $2 | $6 |
+| `grok-4.6` | $2 | $6 |
+| `grok-4.7` | $2 | $6 |
 
 ### DeepSeek
 
@@ -194,6 +171,16 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 | `deepseek-v4-pro` | $1.32 | $3.96 |
 | `deepseek-v4-pro-0813` | $1.32 | $3.96 |
 | `deepseek-v4.1-flash` | $0.63 | $2.52 |
+
+### Google
+
+3 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `gemini-4-carbon` | $4 | $20 |
+| `gemini-4-hydrogen` | $1.5 | $7.5 |
+| `gemini-4-neon` | $3 | $15 |
 
 ### MiniMax
 
@@ -213,14 +200,6 @@ New here? Start with $20 in free credit. Top up $100, get up to $330 in LLM cred
 |---|---:|---:|
 | `mimo-v2.6-flash` | $0.14 | $0.28 |
 | `mimo-v2.6-pro` | $0.435 | $0.87 |
-
-### Hunyuan
-
-1 models · live prices: [modapi.ai/pricing?search=hunyuan](https://modapi.ai/pricing?search=hunyuan&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `hy4-preview` | $1.751 | $5.252 |
 <!-- pricing:end -->
 
 ## Use any of these models with an OpenAI-compatible client
