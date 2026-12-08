@@ -2,8 +2,10 @@
 
 Usage: python scripts/update.py
 No API key is needed; the pricing endpoint is public. Prices are USD per 1M tokens,
-rounded to 4 significant digits as shown on https://modapi.ai/pricing. For models with
-tiered pricing (by context length), the entry tier is used. A model keeps its `updated`
+rounded to 4 significant digits as shown on https://modapi.ai/pricing. Each model's price is its
+official rate minus the discount of the cheapest public channel group that serves it (the groups
+listed in the endpoint's group_ratio, minus Multimedia and auto). For models with tiered pricing
+(by context length), the entry tier is used. A model keeps its `updated`
 date until its price changes, so the files only change when a price does.
 If any price changed, a commit message describing the changes is written to .commit-msg.
 """
@@ -25,6 +27,8 @@ SEARCH = {"Anthropic": "claude", "Google": "gemini", "xAI": "grok", "Moonshot (K
 UTM = "utm_source=github&utm_medium=referral&utm_campaign=offsite_seo"
 TIER = re.compile(r"p\s*\*\s*([\d.]+)\s*\+\s*c\s*\*\s*([\d.]+)")
 FIELDS = ["vendor", "model", "input", "output", "updated"]
+NON_LLM_GROUPS = {"Multimedia", "auto"}
+MIN_KEEP = 0.5  # refuse to write if fewer than half of the previous models come back
 START, END = "<!-- pricing:start -->", "<!-- pricing:end -->"
 
 
@@ -32,9 +36,13 @@ def sig4(v):
     return float(f"{v:.4g}")
 
 
+def public_groups(m, group_ratio):
+    return [g for g in (m.get("enable_groups") or []) if g in group_ratio and g not in NON_LLM_GROUPS]
+
+
 def price(m, group_ratio):
-    groups = [g for g in (m.get("enable_groups") or []) if g.startswith("LLM_")]
-    ratio = min(group_ratio.get(g, 1) for g in groups)
+    groups = public_groups(m, group_ratio)
+    ratio = min(group_ratio[g] for g in groups)
     hit = TIER.search(m.get("billing_expr") or "")
     if hit:
         i, o = float(hit.group(1)), float(hit.group(2))
@@ -53,7 +61,7 @@ def fetch():
     vendors = {v["id"]: v["name"] for v in data["vendors"]}
     rows = []
     for m in data["data"]:
-        if not any(g.startswith("LLM_") for g in (m.get("enable_groups") or [])):
+        if not public_groups(m, data["group_ratio"]):
             continue
         if any(w in m["model_name"] for w in SKIP_MODEL_WORDS):
             continue
@@ -95,7 +103,11 @@ def main():
     if json_path.exists():
         old = {(r["vendor"], r["model"]): r for r in json.loads(json_path.read_text())["models"]}
     rows, changes = [], []
-    for r in fetch():
+    fetched = fetch()
+    if old and len(fetched) < MIN_KEEP * len(old):
+        raise SystemExit(f"Only {len(fetched)} models came back (previously {len(old)}); "
+                         "the endpoint or its group names may have changed. Nothing written.")
+    for r in fetched:
         prev = old.pop((r["vendor"], r["model"]), None)
         if prev and (prev["input"], prev["output"]) == (r["input"], r["output"]):
             r["updated"] = prev["updated"]

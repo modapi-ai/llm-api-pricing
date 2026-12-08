@@ -1,113 +1,146 @@
 vendor,model,input,output,updated
-Alibaba (Qwen),qwen-flash,0.105,0.84,2026-11-22
-Alibaba (Qwen),qwen-max,3.36,13.44,2026-11-22
-Alibaba (Qwen),qwen-plus,0.84,2.52,2026-11-24
-Alibaba (Qwen),qwen-plus-2025-12-01,0.84,2.52,2026-11-22
-Alibaba (Qwen),qwen-plus-character,1.05,2.94,2026-11-22
-Alibaba (Qwen),qwen3-vl-plus,0.42,3.36,2026-11-24
-Alibaba (Qwen),qwen3.5-122b-a10b,0.84,6.72,2026-11-22
-Alibaba (Qwen),qwen3.5-27b,0.63,5.04,2026-11-22
-Alibaba (Qwen),qwen3.5-35b-a3b,0.525,4.2,2026-11-22
-Alibaba (Qwen),qwen3.5-397b-a17b,1.26,7.56,2026-11-22
-Alibaba (Qwen),qwen3.5-plus,0.84,5.04,2026-11-22
-Alibaba (Qwen),qwen3.5-plus-2026-02-15,0.84,5.04,2026-11-22
-Alibaba (Qwen),qwen3.7-max,5.25,15.75,2026-11-22
-Alibaba (Qwen),qwen3.8-max,2.0,6.0,2026-11-22
-Alibaba (Qwen),qwen3.8-max-0902,4.2,12.6,2026-11-24
-Alibaba (Qwen),qwen3.8-omni-flash,0.315,0.987,2026-11-22
-Alibaba (Qwen),qwen4-max,3.15,9.45,2026-11-23
-Alibaba (Qwen),qwq-32b,5.381,16.14,2026-11-24
-Anthropic,claude-fable-5,10.0,50.0,2026-11-22
-Anthropic,claude-fable-5-1,10.0,50.0,2026-11-22
-Anthropic,claude-fable-5-2,8.0,40.0,2026-11-23
-Anthropic,claude-haiku-4-5-20251001,1.0,5.0,2026-11-22
-Anthropic,claude-haiku-5-5,0.1,0.5,2026-11-22
-Anthropic,claude-opus-4-5-20251101,10.5,52.5,2026-12-03
-Anthropic,claude-opus-4-6,5.0,25.0,2026-11-22
-Anthropic,claude-opus-4-7,5.0,25.0,2026-11-22
-Anthropic,claude-opus-4-8,5.0,25.0,2026-11-22
-Anthropic,claude-opus-5,5.0,25.0,2026-11-22
-Anthropic,claude-opus-5-5,4.0,20.0,2026-11-22
-Anthropic,claude-sonnet-4-6,3.0,15.0,2026-11-22
-Anthropic,claude-sonnet-5,2.0,10.0,2026-11-22
-Anthropic,claude-sonnet-5-5,2.0,10.0,2026-11-22
-DeepSeek,deepseek-v3-1,0.7429,2.229,2026-11-22
-DeepSeek,deepseek-v4-pro,1.32,3.96,2026-11-24
-DeepSeek,deepseek-v4-pro-0813,1.32,3.96,2026-11-22
-DeepSeek,deepseek-v4.1-flash,0.63,2.52,2026-12-01
-Google,gemini-4-carbon,4.0,20.0,2026-12-03
-Google,gemini-4-hydrogen,1.5,7.5,2026-11-24
-Google,gemini-4-neon,3.0,15.0,2026-11-25
-MiniMax,MiniMax-M2.5,0.63,2.52,2026-11-22
-MiniMax,MiniMax-M3,0.63,2.52,2026-11-22
-MiniMax,MiniMax-M3.1-Flash,0.15,0.6,2026-11-22
-Moonshot (Kimi),kimi-k2-0711-preview,0.775,3.1,2026-11-22
-Moonshot (Kimi),kimi-k2.5,1.427,7.494,2026-11-22
-Moonshot (Kimi),kimi-k2.6,0.95,4.0,2026-11-24
-Moonshot (Kimi),kimi-k2.7-code,0.95,4.0,2026-11-24
-Moonshot (Kimi),kimi-k3,3.0,15.0,2026-11-22
-Moonshot (Kimi),kimi-k3.1-pro,4.2,21.0,2026-12-01
-OpenAI,gpt-4.1,2.0,8.0,2026-11-22
-OpenAI,gpt-4.1-2025-04-14,2.0,8.0,2026-11-22
-OpenAI,gpt-4.1-mini,0.4,1.6,2026-11-22
-OpenAI,gpt-4.1-mini-2025-04-14,0.4,1.6,2026-11-22
-OpenAI,gpt-4.1-nano,0.21,0.84,2026-12-03
-OpenAI,gpt-4.1-nano-2025-04-14,0.1,0.4,2026-11-22
-OpenAI,gpt-4o,2.5,10.0,2026-11-22
-OpenAI,gpt-4o-2024-05-13,5.0,15.0,2026-11-22
-OpenAI,gpt-4o-2024-08-06,2.5,10.0,2026-11-22
-OpenAI,gpt-4o-2024-11-20,2.5,10.0,2026-11-22
-OpenAI,gpt-4o-mini,0.15,0.6,2026-11-22
-OpenAI,gpt-4o-mini-2024-07-18,0.15,0.6,2026-11-22
-OpenAI,gpt-5,1.25,10.0,2026-11-22
-OpenAI,gpt-5-2025-08-07,1.25,10.0,2026-11-22
-OpenAI,gpt-5-mini,0.25,2.0,2026-11-22
-OpenAI,gpt-5-mini-2025-08-07,0.25,2.0,2026-11-22
-OpenAI,gpt-5-nano,0.05,0.4,2026-11-22
-OpenAI,gpt-5-nano-2025-08-07,0.05,0.4,2026-11-22
-OpenAI,gpt-5-search-api,2.625,21.0,2026-11-22
-OpenAI,gpt-5-search-api-2025-10-14,2.625,21.0,2026-11-22
-OpenAI,gpt-5.1,1.25,10.0,2026-11-22
-OpenAI,gpt-5.1-2025-11-13,1.25,10.0,2026-11-22
-OpenAI,gpt-5.2,1.75,14.0,2026-11-22
-OpenAI,gpt-5.4,2.5,15.0,2026-11-22
-OpenAI,gpt-5.4-mini,1.575,9.45,2026-12-03
-OpenAI,gpt-5.4-mini-2026-03-17,1.575,9.45,2026-12-03
-OpenAI,gpt-5.4-nano,0.2,1.25,2026-11-22
-OpenAI,gpt-5.4-nano-2026-03-17,0.42,2.625,2026-11-24
-OpenAI,gpt-5.4-pro,63.0,378.0,2026-11-24
-OpenAI,gpt-5.4-pro-2026-03-05,63.0,378.0,2026-11-24
-OpenAI,gpt-5.5,5.0,30.0,2026-11-22
-OpenAI,gpt-5.5-pro,63.0,378.0,2026-11-22
-OpenAI,gpt-5.6-luna,0.42,2.52,2026-12-03
-OpenAI,gpt-5.6-sol,5.0,30.0,2026-12-03
-OpenAI,gpt-5.6-terra,2.0,12.0,2026-11-22
-OpenAI,gpt-6-astra,10.0,50.0,2026-11-22
-OpenAI,gpt-6-luna,0.21,1.05,2026-11-24
-OpenAI,gpt-6-sol,2.0,10.0,2026-11-22
-OpenAI,gpt-6.1-sol,2.0,10.0,2026-11-22
-OpenAI,gpt-6.1-terra,2.1,10.5,2026-11-29
-OpenAI,gpt-6.2-astra,8.0,40.0,2026-11-23
-OpenAI,gpt-6.2-sol,2.0,10.0,2026-11-23
-OpenAI,o1,15.0,60.0,2026-11-22
-OpenAI,o1-2024-12-17,15.0,60.0,2026-11-22
-OpenAI,o3,2.0,8.0,2026-11-22
-OpenAI,o3-2025-04-16,2.0,8.0,2026-11-22
-OpenAI,o3-mini,1.1,4.4,2026-11-22
-OpenAI,o3-mini-2025-01-31,1.1,4.4,2026-11-22
-OpenAI,o4-mini,1.1,4.4,2026-11-22
-OpenAI,o4-mini-2025-04-16,1.1,4.4,2026-11-22
-Xiaomi,mimo-v2.6-flash,0.14,0.28,2026-11-24
-Xiaomi,mimo-v2.6-pro,0.435,0.87,2026-11-24
-Zhipu (GLM),glm-4-airx,1.477,5.907,2026-11-22
-Zhipu (GLM),glm-4-long,0.1477,0.5907,2026-11-22
-Zhipu (GLM),glm-5,1.24,5.582,2026-11-22
-Zhipu (GLM),glm-5.1,0.886,3.544,2026-11-24
-Zhipu (GLM),glm-5.2,1.4,4.4,2026-11-24
-Zhipu (GLM),glm-5.3,1.4,4.4,2026-11-22
-Zhipu (GLM),glm-5.3-flash,0.15,0.5,2026-11-22
-xAI,grok-4,3.0,15.0,2026-11-22
-xAI,grok-4.3,1.25,2.5,2026-11-22
-xAI,grok-4.5,2.0,6.0,2026-11-22
-xAI,grok-4.6,2.0,6.0,2026-11-22
-xAI,grok-4.7,2.0,6.0,2026-11-22
+Alibaba (Qwen),qwen-flash,0.03,0.24,2026-12-08
+Alibaba (Qwen),qwen-max,0.96,3.84,2026-12-08
+Alibaba (Qwen),qwen-plus,0.24,0.72,2026-12-08
+Alibaba (Qwen),qwen-plus-2025-12-01,0.24,0.72,2026-12-08
+Alibaba (Qwen),qwen-plus-character,0.3,0.84,2026-12-08
+Alibaba (Qwen),qwen3-vl-plus,0.12,0.96,2026-12-08
+Alibaba (Qwen),qwen3.5-122b-a10b,0.24,1.92,2026-12-08
+Alibaba (Qwen),qwen3.5-27b,0.18,1.44,2026-12-08
+Alibaba (Qwen),qwen3.5-35b-a3b,0.15,1.2,2026-12-08
+Alibaba (Qwen),qwen3.5-397b-a17b,0.36,2.16,2026-12-08
+Alibaba (Qwen),qwen3.5-plus,0.24,1.44,2026-12-08
+Alibaba (Qwen),qwen3.5-plus-2026-02-15,0.24,1.44,2026-12-08
+Alibaba (Qwen),qwen3.6-27b,0.54,3.24,2026-12-08
+Alibaba (Qwen),qwen3.6-35b-a3b,0.2232,1.337,2026-12-08
+Alibaba (Qwen),qwen3.6-plus,0.45,2.7,2026-12-08
+Alibaba (Qwen),qwen3.6-plus-2026-04-02,0.45,2.7,2026-12-08
+Alibaba (Qwen),qwen3.7-max,1.5,4.5,2026-12-08
+Alibaba (Qwen),qwen3.7-plus,0.36,1.44,2026-12-08
+Alibaba (Qwen),qwen3.8-27b,0.45,2.7,2026-12-08
+Alibaba (Qwen),qwen3.8-max,1.2,3.6,2026-12-08
+Alibaba (Qwen),qwen3.8-max-0902,1.2,3.6,2026-12-08
+Alibaba (Qwen),qwen3.8-omni-flash,0.09,0.282,2026-12-08
+Alibaba (Qwen),qwen4-max,0.9,2.7,2026-12-08
+Alibaba (Qwen),qwq-32b,1.537,4.612,2026-12-08
+Anthropic,claude-fable-5,3.0,15.0,2026-12-08
+Anthropic,claude-fable-5-1,3.0,15.0,2026-12-08
+Anthropic,claude-fable-5-2,2.4,12.0,2026-12-08
+Anthropic,claude-haiku-4-5,7.5,37.5,2026-12-08
+Anthropic,claude-haiku-4-5-20251001,0.3,1.5,2026-12-08
+Anthropic,claude-haiku-5-5,0.03,0.15,2026-12-08
+Anthropic,claude-opus-4-5,22.5,112.5,2026-12-08
+Anthropic,claude-opus-4-5-20251101,1.5,7.5,2026-12-08
+Anthropic,claude-opus-4-6,1.5,7.5,2026-12-08
+Anthropic,claude-opus-4-7,1.5,7.5,2026-12-08
+Anthropic,claude-opus-4-8,0.5,2.5,2026-12-08
+Anthropic,claude-opus-5,1.5,7.5,2026-12-08
+Anthropic,claude-opus-5-5,0.4,2.0,2026-12-08
+Anthropic,claude-sonnet-4,22.5,112.5,2026-12-08
+Anthropic,claude-sonnet-4-20250514,0.9,4.5,2026-12-08
+Anthropic,claude-sonnet-4-5,22.5,112.5,2026-12-08
+Anthropic,claude-sonnet-4-6,0.9,4.5,2026-12-08
+Anthropic,claude-sonnet-5,0.6,3.0,2026-12-08
+Anthropic,claude-sonnet-5-5,0.2,1.0,2026-12-08
+ByteDance,doubao-seed-2-0-code-preview-260215,0.4253,2.126,2026-12-08
+ByteDance,doubao-seed-2-0-lite-260215,0.07974,0.4784,2026-12-08
+ByteDance,doubao-seed-2-0-pro-260215,0.4253,2.126,2026-12-08
+ByteDance,doubao-seed-2-1-pro-260628,1.171,5.854,2026-12-08
+ByteDance,doubao-seed-2-1-pro-260915,0.8064,4.032,2026-12-08
+ByteDance,doubao-seed-2-1-turbo-260628,0.45,2.25,2026-12-08
+DeepSeek,deepseek-v3-1,0.4457,1.337,2026-12-08
+DeepSeek,deepseek-v4-pro,0.792,2.376,2026-12-08
+DeepSeek,deepseek-v4.1-flash,0.18,0.72,2026-12-08
+Google,gemini-3-flash-preview,0.3,1.8,2026-12-08
+Google,gemini-3.1-flash-lite,0.075,0.45,2026-12-08
+Google,gemini-3.1-flash-lite-preview,0.15,0.9,2026-12-08
+Google,gemini-3.5-flash,0.45,2.7,2026-12-08
+Google,gemini-3.5-flash-lite,0.18,1.5,2026-12-08
+Google,gemini-3.8-flash,0.45,2.25,2026-12-08
+Google,gemini-4-argon,1.2,6.0,2026-12-08
+Google,gemini-4-carbon,1.2,6.0,2026-12-08
+Google,gemini-4-carbon-high,22.5,90.0,2026-12-08
+Google,gemini-4-carbon-low,22.5,90.0,2026-12-08
+Google,gemini-4-carbon-medium,22.5,90.0,2026-12-08
+Google,gemini-4-hydrogen,0.45,2.25,2026-12-08
+Google,gemini-4-hydrogen-high,22.5,90.0,2026-12-08
+Google,gemini-4-hydrogen-low,22.5,90.0,2026-12-08
+Google,gemini-4-hydrogen-medium,22.5,90.0,2026-12-08
+Google,gemini-4-hydrogen-xhigh,22.5,90.0,2026-12-08
+Google,gemini-4-neon,0.9,4.5,2026-12-08
+Hunyuan,hy4-flash,0.063,0.2529,2026-12-08
+Hunyuan,hy4-preview,0.5004,1.501,2026-12-08
+MiniMax,MiniMax-M2.5,0.18,0.72,2026-12-08
+MiniMax,MiniMax-M3,0.18,0.72,2026-12-08
+MiniMax,MiniMax-M3.1-Flash,0.09,0.36,2026-12-08
+Moonshot (Kimi),kimi-k2-0711-preview,0.465,1.86,2026-12-08
+Moonshot (Kimi),kimi-k2.5,0.4078,2.141,2026-12-08
+Moonshot (Kimi),kimi-k2.6,0.57,2.4,2026-12-08
+Moonshot (Kimi),kimi-k2.7-code,0.57,2.4,2026-12-08
+Moonshot (Kimi),kimi-k3,1.8,9.0,2026-12-08
+Moonshot (Kimi),kimi-k3.1-pro,1.2,6.0,2026-12-08
+OpenAI,gpt-3.5-turbo,0.3,0.9,2026-12-08
+OpenAI,gpt-3.5-turbo-0125,0.3102,0.9306,2026-12-08
+OpenAI,gpt-4-turbo,6.0,18.0,2026-12-08
+OpenAI,gpt-4-turbo-2024-04-09,6.0,18.0,2026-12-08
+OpenAI,gpt-4.1,0.6,2.4,2026-12-08
+OpenAI,gpt-4.1-2025-04-14,0.6,2.4,2026-12-08
+OpenAI,gpt-4.1-mini,0.12,0.48,2026-12-08
+OpenAI,gpt-4.1-mini-2025-04-14,0.04,0.16,2026-12-08
+OpenAI,gpt-4o,0.25,1.0,2026-12-08
+OpenAI,gpt-4o-2024-05-13,0.5,1.5,2026-12-08
+OpenAI,gpt-4o-2024-08-06,0.75,3.0,2026-12-08
+OpenAI,gpt-4o-2024-11-20,0.75,3.0,2026-12-08
+OpenAI,gpt-4o-mini,0.045,0.18,2026-12-08
+OpenAI,gpt-4o-mini-2024-07-18,0.015,0.06,2026-12-08
+OpenAI,gpt-5,0.125,1.0,2026-12-08
+OpenAI,gpt-5-2025-08-07,0.125,1.0,2026-12-08
+OpenAI,gpt-5-codex,0.75,6.0,2026-12-08
+OpenAI,gpt-5-mini,0.075,0.6,2026-12-08
+OpenAI,gpt-5-mini-2025-08-07,0.075,0.6,2026-12-08
+OpenAI,gpt-5-nano,0.015,0.12,2026-12-08
+OpenAI,gpt-5-nano-2025-08-07,0.015,0.12,2026-12-08
+OpenAI,gpt-5.1,0.125,1.0,2026-12-08
+OpenAI,gpt-5.1-2025-11-13,0.125,1.0,2026-12-08
+OpenAI,gpt-5.2,0.525,4.2,2026-12-08
+OpenAI,gpt-5.4,0.75,4.5,2026-12-08
+OpenAI,gpt-5.4-mini,0.45,2.7,2026-12-08
+OpenAI,gpt-5.4-nano,0.06,0.375,2026-12-08
+OpenAI,gpt-5.4-nano-2026-03-17,0.18,1.125,2026-12-08
+OpenAI,gpt-5.4-pro,18.0,108.0,2026-12-08
+OpenAI,gpt-5.5,0.5,3.0,2026-12-08
+OpenAI,gpt-5.5-pro,27.0,162.0,2026-12-08
+OpenAI,gpt-5.6-luna,0.12,0.72,2026-12-08
+OpenAI,gpt-5.6-sol,0.5,3.0,2026-12-08
+OpenAI,gpt-5.6-terra,0.2,1.2,2026-12-08
+OpenAI,gpt-6-astra,1.0,5.0,2026-12-08
+OpenAI,gpt-6-luna,0.03,0.15,2026-12-08
+OpenAI,gpt-6-sol,0.2,1.0,2026-12-08
+OpenAI,gpt-6.1-sol,0.2,1.0,2026-12-08
+OpenAI,gpt-6.1-terra,0.1,0.5,2026-12-08
+OpenAI,gpt-6.2-astra,0.8,4.0,2026-12-08
+OpenAI,gpt-6.2-sol,0.2,1.0,2026-12-08
+OpenAI,gpt-chat-latest,0.6618,3.971,2026-12-08
+OpenAI,o1,1.5,6.0,2026-12-08
+OpenAI,o1-2024-12-17,1.5,6.0,2026-12-08
+OpenAI,o3,0.2,0.8,2026-12-08
+OpenAI,o3-2025-04-16,0.2,0.8,2026-12-08
+OpenAI,o3-mini,0.11,0.44,2026-12-08
+OpenAI,o3-mini-2025-01-31,0.11,0.44,2026-12-08
+OpenAI,o4-mini,0.11,0.44,2026-12-08
+OpenAI,o4-mini-2025-04-16,0.33,1.32,2026-12-08
+Xiaomi,mimo-v2.6-flash,0.084,0.168,2026-12-08
+Xiaomi,mimo-v2.6-pro,0.261,0.522,2026-12-08
+Zhipu (GLM),glm-4-airx,0.886,3.544,2026-12-08
+Zhipu (GLM),glm-4-long,0.0886,0.3544,2026-12-08
+Zhipu (GLM),glm-5,0.3544,1.595,2026-12-08
+Zhipu (GLM),glm-5.1,0.5316,2.126,2026-12-08
+Zhipu (GLM),glm-5.2,0.84,2.64,2026-12-08
+Zhipu (GLM),glm-5.3,0.84,2.64,2026-12-08
+Zhipu (GLM),glm-5.3-flash,0.045,0.15,2026-12-08
+Zhipu (GLM),glm-5.4,0.84,2.64,2026-12-08
+xAI,grok-4.3,0.75,1.5,2026-12-08
+xAI,grok-4.5,0.2,0.6,2026-12-08
+xAI,grok-4.6,0.2,0.6,2026-12-08
+xAI,grok-4.7,0.2,0.6,2026-12-08
+xAI,grok-4.7-build-fast,0.4,1.2,2026-12-08
