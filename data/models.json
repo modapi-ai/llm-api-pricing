@@ -521,6 +521,13 @@
    "updated": "2026-12-08"
   },
   {
+   "vendor": "MiniMax",
+   "model": "MiniMax-M4",
+   "input": 0.48,
+   "output": 1.86,
+   "updated": "2026-12-08"
+  },
+  {
    "vendor": "Moonshot (Kimi)",
    "model": "kimi-k2-0711-preview",
    "input": 0.465,

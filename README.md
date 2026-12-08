@@ -210,6 +210,17 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `grok-4.7` | $0.2 | $0.6 |
 | `grok-4.7-build-fast` | $0.4 | $1.2 |
 
+### MiniMax
+
+4 models · live prices: [modapi.ai/pricing?search=minimax](https://modapi.ai/pricing?search=minimax&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `MiniMax-M2.5` | $0.18 | $0.72 |
+| `MiniMax-M3` | $0.18 | $0.72 |
+| `MiniMax-M3.1-Flash` | $0.09 | $0.36 |
+| `MiniMax-M4` | $0.48 | $1.86 |
+
 ### DeepSeek
 
 3 models · live prices: [modapi.ai/pricing?search=deepseek](https://modapi.ai/pricing?search=deepseek&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
@@ -219,16 +230,6 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `deepseek-v3-1` | $0.4457 | $1.337 |
 | `deepseek-v4-pro` | $0.792 | $2.376 |
 | `deepseek-v4.1-flash` | $0.18 | $0.72 |
-
-### MiniMax
-
-3 models · live prices: [modapi.ai/pricing?search=minimax](https://modapi.ai/pricing?search=minimax&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `MiniMax-M2.5` | $0.18 | $0.72 |
-| `MiniMax-M3` | $0.18 | $0.72 |
-| `MiniMax-M3.1-Flash` | $0.09 | $0.36 |
 
 ### Hunyuan
 
