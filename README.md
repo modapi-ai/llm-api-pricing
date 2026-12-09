@@ -109,33 +109,30 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Anthropic
 
-19 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+16 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
 | `claude-fable-5` | $3 | $15 |
 | `claude-fable-5-1` | $3 | $15 |
 | `claude-fable-5-2` | $2.4 | $12 |
-| `claude-haiku-4-5` | $7.5 | $37.5 |
+| `claude-haiku-4-5` | $0.1 | $0.5 |
 | `claude-haiku-4-5-20251001` | $0.3 | $1.5 |
 | `claude-haiku-5-5` | $0.03 | $0.15 |
-| `claude-opus-4-5` | $22.5 | $112.5 |
+| `claude-opus-4-5` | $1.5 | $7.5 |
 | `claude-opus-4-5-20251101` | $1.5 | $7.5 |
 | `claude-opus-4-6` | $1.5 | $7.5 |
 | `claude-opus-4-7` | $1.5 | $7.5 |
 | `claude-opus-4-8` | $0.5 | $2.5 |
 | `claude-opus-5` | $1.5 | $7.5 |
 | `claude-opus-5-5` | $0.4 | $2 |
-| `claude-sonnet-4` | $22.5 | $112.5 |
-| `claude-sonnet-4-20250514` | $0.9 | $4.5 |
-| `claude-sonnet-4-5` | $22.5 | $112.5 |
 | `claude-sonnet-4-6` | $0.9 | $4.5 |
 | `claude-sonnet-5` | $0.6 | $3 |
 | `claude-sonnet-5-5` | $0.2 | $1 |
 
 ### Google
 
-17 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+10 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
@@ -147,14 +144,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `gemini-3.8-flash` | $0.45 | $2.25 |
 | `gemini-4-argon` | $1.2 | $6 |
 | `gemini-4-carbon` | $1.2 | $6 |
-| `gemini-4-carbon-high` | $22.5 | $90 |
-| `gemini-4-carbon-low` | $22.5 | $90 |
-| `gemini-4-carbon-medium` | $22.5 | $90 |
 | `gemini-4-hydrogen` | $0.45 | $2.25 |
-| `gemini-4-hydrogen-high` | $22.5 | $90 |
-| `gemini-4-hydrogen-low` | $22.5 | $90 |
-| `gemini-4-hydrogen-medium` | $22.5 | $90 |
-| `gemini-4-hydrogen-xhigh` | $22.5 | $90 |
 | `gemini-4-neon` | $0.9 | $4.5 |
 
 ### Zhipu (GLM)
@@ -172,6 +162,20 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `glm-5.3-flash` | $0.045 | $0.15 |
 | `glm-5.4` | $0.84 | $2.64 |
 
+### Moonshot (Kimi)
+
+7 models · live prices: [modapi.ai/pricing?search=kimi](https://modapi.ai/pricing?search=kimi&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `kimi-k2-0711-preview` | $0.465 | $1.86 |
+| `kimi-k2.5` | $0.4078 | $2.141 |
+| `kimi-k2.6` | $0.57 | $2.4 |
+| `kimi-k2.7-code` | $0.57 | $2.4 |
+| `kimi-k3` | $1.8 | $9 |
+| `kimi-k3.1-pro` | $1.2 | $6 |
+| `kimi-k3.1-pro-highspeed` | $3.6 | $18 |
+
 ### ByteDance
 
 6 models · live prices: [modapi.ai/pricing?search=bytedance](https://modapi.ai/pricing?search=bytedance&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
@@ -185,19 +189,6 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `doubao-seed-2-1-pro-260915` | $0.8064 | $4.032 |
 | `doubao-seed-2-1-turbo-260628` | $0.45 | $2.25 |
 
-### Moonshot (Kimi)
-
-6 models · live prices: [modapi.ai/pricing?search=kimi](https://modapi.ai/pricing?search=kimi&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `kimi-k2-0711-preview` | $0.465 | $1.86 |
-| `kimi-k2.5` | $0.4078 | $2.141 |
-| `kimi-k2.6` | $0.57 | $2.4 |
-| `kimi-k2.7-code` | $0.57 | $2.4 |
-| `kimi-k3` | $1.8 | $9 |
-| `kimi-k3.1-pro` | $1.2 | $6 |
-
 ### xAI
 
 5 models · live prices: [modapi.ai/pricing?search=grok](https://modapi.ai/pricing?search=grok&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
@@ -208,7 +199,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `grok-4.5` | $0.2 | $0.6 |
 | `grok-4.6` | $0.2 | $0.6 |
 | `grok-4.7` | $0.2 | $0.6 |
-| `grok-4.7-build-fast` | $0.4 | $1.2 |
+| `grok-4.7-fast` | $0.4 | $1.2 |
 
 ### MiniMax
 
@@ -231,15 +222,6 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `deepseek-v4-pro` | $0.792 | $2.376 |
 | `deepseek-v4.1-flash` | $0.18 | $0.72 |
 
-### Hunyuan
-
-2 models · live prices: [modapi.ai/pricing?search=hunyuan](https://modapi.ai/pricing?search=hunyuan&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `hy4-flash` | $0.063 | $0.2529 |
-| `hy4-preview` | $0.5004 | $1.501 |
-
 ### Xiaomi
 
 2 models · live prices: [modapi.ai/pricing?search=mimo](https://modapi.ai/pricing?search=mimo&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
@@ -248,6 +230,14 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 |---|---:|---:|
 | `mimo-v2.6-flash` | $0.084 | $0.168 |
 | `mimo-v2.6-pro` | $0.261 | $0.522 |
+
+### Hunyuan
+
+1 models · live prices: [modapi.ai/pricing?search=hunyuan](https://modapi.ai/pricing?search=hunyuan&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `hy4-flash` | $0.063 | $0.2529 |
 <!-- pricing:end -->
 
 ## Use any of these models with an OpenAI-compatible client

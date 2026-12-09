@@ -26,19 +26,16 @@ Alibaba (Qwen),qwq-32b,1.537,4.612,2026-12-08
 Anthropic,claude-fable-5,3.0,15.0,2026-12-08
 Anthropic,claude-fable-5-1,3.0,15.0,2026-12-08
 Anthropic,claude-fable-5-2,2.4,12.0,2026-12-08
-Anthropic,claude-haiku-4-5,7.5,37.5,2026-12-08
+Anthropic,claude-haiku-4-5,0.1,0.5,2026-12-09
 Anthropic,claude-haiku-4-5-20251001,0.3,1.5,2026-12-08
 Anthropic,claude-haiku-5-5,0.03,0.15,2026-12-08
-Anthropic,claude-opus-4-5,22.5,112.5,2026-12-08
+Anthropic,claude-opus-4-5,1.5,7.5,2026-12-09
 Anthropic,claude-opus-4-5-20251101,1.5,7.5,2026-12-08
 Anthropic,claude-opus-4-6,1.5,7.5,2026-12-08
 Anthropic,claude-opus-4-7,1.5,7.5,2026-12-08
 Anthropic,claude-opus-4-8,0.5,2.5,2026-12-08
 Anthropic,claude-opus-5,1.5,7.5,2026-12-08
 Anthropic,claude-opus-5-5,0.4,2.0,2026-12-08
-Anthropic,claude-sonnet-4,22.5,112.5,2026-12-08
-Anthropic,claude-sonnet-4-20250514,0.9,4.5,2026-12-08
-Anthropic,claude-sonnet-4-5,22.5,112.5,2026-12-08
 Anthropic,claude-sonnet-4-6,0.9,4.5,2026-12-08
 Anthropic,claude-sonnet-5,0.6,3.0,2026-12-08
 Anthropic,claude-sonnet-5-5,0.2,1.0,2026-12-08
@@ -59,17 +56,9 @@ Google,gemini-3.5-flash-lite,0.18,1.5,2026-12-08
 Google,gemini-3.8-flash,0.45,2.25,2026-12-08
 Google,gemini-4-argon,1.2,6.0,2026-12-08
 Google,gemini-4-carbon,1.2,6.0,2026-12-08
-Google,gemini-4-carbon-high,22.5,90.0,2026-12-08
-Google,gemini-4-carbon-low,22.5,90.0,2026-12-08
-Google,gemini-4-carbon-medium,22.5,90.0,2026-12-08
 Google,gemini-4-hydrogen,0.45,2.25,2026-12-08
-Google,gemini-4-hydrogen-high,22.5,90.0,2026-12-08
-Google,gemini-4-hydrogen-low,22.5,90.0,2026-12-08
-Google,gemini-4-hydrogen-medium,22.5,90.0,2026-12-08
-Google,gemini-4-hydrogen-xhigh,22.5,90.0,2026-12-08
 Google,gemini-4-neon,0.9,4.5,2026-12-08
 Hunyuan,hy4-flash,0.063,0.2529,2026-12-08
-Hunyuan,hy4-preview,0.5004,1.501,2026-12-08
 MiniMax,MiniMax-M2.5,0.18,0.72,2026-12-08
 MiniMax,MiniMax-M3,0.18,0.72,2026-12-08
 MiniMax,MiniMax-M3.1-Flash,0.09,0.36,2026-12-08
@@ -80,6 +69,7 @@ Moonshot (Kimi),kimi-k2.6,0.57,2.4,2026-12-08
 Moonshot (Kimi),kimi-k2.7-code,0.57,2.4,2026-12-08
 Moonshot (Kimi),kimi-k3,1.8,9.0,2026-12-08
 Moonshot (Kimi),kimi-k3.1-pro,1.2,6.0,2026-12-08
+Moonshot (Kimi),kimi-k3.1-pro-highspeed,3.6,18.0,2026-12-09
 OpenAI,gpt-3.5-turbo,0.3,0.9,2026-12-08
 OpenAI,gpt-3.5-turbo-0125,0.3102,0.9306,2026-12-08
 OpenAI,gpt-4-turbo,6.0,18.0,2026-12-08
@@ -144,4 +134,4 @@ xAI,grok-4.3,0.75,1.5,2026-12-08
 xAI,grok-4.5,0.2,0.6,2026-12-08
 xAI,grok-4.6,0.2,0.6,2026-12-08
 xAI,grok-4.7,0.2,0.6,2026-12-08
-xAI,grok-4.7-build-fast,0.4,1.2,2026-12-08
+xAI,grok-4.7-fast,0.4,1.2,2026-12-09
