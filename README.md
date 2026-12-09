@@ -1,6 +1,6 @@
 # LLM API Pricing
 
-Per-token prices for GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen and other chat models, in USD per 1M input and output tokens. Every model below is served through ModAPI, a cheap LLM API gateway with one OpenAI-compatible endpoint at `https://modapi.ai/v1`. The data is refreshed daily and is free to reuse under the MIT license.
+Per-token prices for GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen and other chat models, in USD per 1M input and output tokens. Every model below is served through ModAPI AI (modapi.ai), a cheap LLM API gateway with one OpenAI-compatible endpoint at `https://modapi.ai/v1`. The data is refreshed daily and is free to reuse under the MIT license.
 
 - **Machine-readable data:** [`data/models.json`](data/models.json) and [`data/models.csv`](data/models.csv), with the fields `vendor`, `model`, `input`, `output`, `updated`.
 - **Source:** the public pricing endpoint [`https://modapi.ai/api/pricing`](https://modapi.ai/api/pricing), which needs no API key. The live price list is at [modapi.ai/pricing](https://modapi.ai/pricing?utm_source=github&utm_medium=referral&utm_campaign=offsite_seo).
