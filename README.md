@@ -120,14 +120,12 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Google
 
-10 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+8 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
 | `gemini-3-flash-preview` | $0.3 | $1.8 |
-| `gemini-3.1-flash-lite` | $0.075 | $0.45 |
 | `gemini-3.1-flash-lite-preview` | $0.15 | $0.9 |
-| `gemini-3.5-flash` | $0.45 | $2.7 |
 | `gemini-3.5-flash-lite` | $0.18 | $1.5 |
 | `gemini-3.8-flash` | $0.45 | $2.25 |
 | `gemini-4-argon` | $1.2 | $6 |
