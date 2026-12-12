@@ -21,7 +21,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 <!-- pricing:start -->
 ### OpenAI
 
-38 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+39 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
@@ -58,6 +58,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `gpt-6.1-terra` | $0.05 | $0.25 |
 | `gpt-6.2-astra` | $0.4 | $2 |
 | `gpt-6.2-sol` | $0.1 | $0.5 |
+| `gpt-6.3-astra` | $0.4 | $2 |
 | `gpt-chat-latest` | $0.6618 | $3.971 |
 | `o1` | $1.5 | $6 |
 | `o1-2024-12-17` | $1.5 | $6 |
@@ -97,7 +98,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Anthropic
 
-16 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+15 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
@@ -107,16 +108,15 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `claude-haiku-4-5` | $0.1 | $0.5 |
 | `claude-haiku-4-5-20251001` | $0.15 | $0.75 |
 | `claude-haiku-5-5` | $0.015 | $0.075 |
-| `claude-opus-4-5` | $1 | $5 |
-| `claude-opus-4-5-20251101` | $1 | $5 |
-| `claude-opus-4-6` | $1 | $5 |
+| `claude-opus-4-5-20251101` | $4.5 | $22.5 |
+| `claude-opus-4-6` | $1.5 | $7.5 |
 | `claude-opus-4-7` | $0.75 | $3.75 |
 | `claude-opus-4-8` | $0.5 | $2.5 |
 | `claude-opus-5` | $0.75 | $3.75 |
-| `claude-opus-5-5` | $0.2 | $1 |
-| `claude-sonnet-4-6` | $0.6 | $3 |
+| `claude-opus-5-5` | $0.4 | $2 |
+| `claude-sonnet-4-6` | $0.9 | $4.5 |
 | `claude-sonnet-5` | $0.3 | $1.5 |
-| `claude-sonnet-5-5` | $0.1 | $0.5 |
+| `claude-sonnet-5-5` | $0.2 | $1 |
 
 ### Google
 
