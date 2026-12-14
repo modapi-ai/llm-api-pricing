@@ -173,9 +173,9 @@
   {
    "vendor": "Amazon",
    "model": "ergo-1.0",
-   "input": 0.05,
-   "output": 0.15,
-   "updated": "2026-12-10"
+   "input": 0.1,
+   "output": 0.3,
+   "updated": "2026-12-14"
   },
   {
    "vendor": "Anthropic",
