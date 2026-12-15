@@ -99,15 +99,30 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `claude-fable-5-2` | $2.4 | $12 |
 | `claude-haiku-4-5-20251001` | $0.15 | $0.75 |
 | `claude-haiku-5-5` | $0.015 | $0.075 |
-| `claude-opus-4-5-20251101` | $4.5 | $22.5 |
-| `claude-opus-4-6` | $1.5 | $7.5 |
+| `claude-opus-4-5-20251101` | $1 | $5 |
+| `claude-opus-4-6` | $1 | $5 |
 | `claude-opus-4-7` | $0.75 | $3.75 |
 | `claude-opus-4-8` | $0.5 | $2.5 |
 | `claude-opus-5` | $0.75 | $3.75 |
 | `claude-opus-5-5` | $0.4 | $2 |
-| `claude-sonnet-4-6` | $0.9 | $4.5 |
+| `claude-sonnet-4-6` | $0.6 | $3 |
 | `claude-sonnet-5` | $0.3 | $1.5 |
 | `claude-sonnet-5-5` | $0.2 | $1 |
+
+### Google
+
+8 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `gemini-3-flash-preview` | $0.3 | $1.8 |
+| `gemini-3.5-flash-lite` | $0.18 | $1.5 |
+| `gemini-3.6-flash` | $0.1125 | $0.5625 |
+| `gemini-3.7-flash` | $0.1125 | $0.5625 |
+| `gemini-3.8-flash` | $0.1125 | $0.5625 |
+| `gemini-4-carbon` | $0.6 | $3 |
+| `gemini-4-hydrogen` | $0.225 | $1.125 |
+| `gemini-4-neon` | $0.45 | $2.25 |
 
 ### ByteDance
 
@@ -121,19 +136,6 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `doubao-seed-2-1-pro-260628` | $1.171 | $5.854 |
 | `doubao-seed-2-1-pro-260915` | $0.8064 | $4.032 |
 | `doubao-seed-2-1-turbo-260628` | $0.45 | $2.25 |
-
-### Google
-
-6 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `gemini-3-flash-preview` | $0.3 | $1.8 |
-| `gemini-3.5-flash-lite` | $0.18 | $1.5 |
-| `gemini-3.8-flash` | $0.45 | $2.25 |
-| `gemini-4-carbon` | $0.6 | $3 |
-| `gemini-4-hydrogen` | $0.225 | $1.125 |
-| `gemini-4-neon` | $0.45 | $2.25 |
 
 ### Moonshot (Kimi)
 
