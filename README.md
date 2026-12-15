@@ -9,7 +9,7 @@ Per-token prices for GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM, Qwen and ot
 ## How prices are shown
 
 - Prices are USD per 1M tokens, rounded to 4 significant digits, the same as modapi.ai/pricing.
-- Each price is the model's official rate minus the discount of the cheapest public channel group that serves it (currently Tier_2, Tier_6, Tier_8 or Tier_9). ModPass member groups are not included.
+- Each price is the model's official rate minus the discount of the cheapest channel group that serves it, in the General or Coding series. Every group is open to every account.
 - Where a model has tiered pricing by context length, the entry tier is shown.
 - `updated` is the date the model's price last changed in this dataset.
 - Embedding and rerank models are not included.
