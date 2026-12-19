@@ -211,7 +211,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
-| `ergo-1.0` | $0.1 | $0.3 |
+| `ergo-1.0` | $0.15 | $0.45 |
 
 ### Hunyuan
 
