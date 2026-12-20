@@ -38,8 +38,6 @@ Anthropic,claude-opus-5-5,0.4,2.0,2026-12-12
 Anthropic,claude-sonnet-4-6,0.6,3.0,2026-12-15
 Anthropic,claude-sonnet-5,0.3,1.5,2026-12-10
 Anthropic,claude-sonnet-5-5,0.2,1.0,2026-12-12
-ByteDance,doubao-seed-2-0-code-preview-260215,0.4253,2.126,2026-12-08
-ByteDance,doubao-seed-2-0-lite-260215,0.07974,0.4784,2026-12-08
 ByteDance,doubao-seed-2-0-pro-260215,0.4253,2.126,2026-12-08
 ByteDance,doubao-seed-2-1-pro-260628,1.171,5.854,2026-12-08
 ByteDance,doubao-seed-2-1-pro-260915,0.8064,4.032,2026-12-08
@@ -55,6 +53,7 @@ Google,gemini-3.8-flash,0.1125,0.5625,2026-12-15
 Google,gemini-4-carbon,0.6,3.0,2026-12-10
 Google,gemini-4-hydrogen,0.225,1.125,2026-12-10
 Google,gemini-4-neon,0.45,2.25,2026-12-10
+Google,gemini-helium,0.45,2.25,2026-12-20
 Hunyuan,hy4-flash,0.063,0.2529,2026-12-08
 MiniMax,MiniMax-M2.5,0.18,0.72,2026-12-08
 MiniMax,MiniMax-M3,0.18,0.72,2026-12-08

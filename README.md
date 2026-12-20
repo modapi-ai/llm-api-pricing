@@ -111,7 +111,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Google
 
-8 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+9 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
@@ -123,19 +123,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `gemini-4-carbon` | $0.6 | $3 |
 | `gemini-4-hydrogen` | $0.225 | $1.125 |
 | `gemini-4-neon` | $0.45 | $2.25 |
-
-### ByteDance
-
-6 models · live prices: [modapi.ai/pricing?search=bytedance](https://modapi.ai/pricing?search=bytedance&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `doubao-seed-2-0-code-preview-260215` | $0.4253 | $2.126 |
-| `doubao-seed-2-0-lite-260215` | $0.07974 | $0.4784 |
-| `doubao-seed-2-0-pro-260215` | $0.4253 | $2.126 |
-| `doubao-seed-2-1-pro-260628` | $1.171 | $5.854 |
-| `doubao-seed-2-1-pro-260915` | $0.8064 | $4.032 |
-| `doubao-seed-2-1-turbo-260628` | $0.45 | $2.25 |
+| `gemini-helium` | $0.45 | $2.25 |
 
 ### Moonshot (Kimi)
 
@@ -174,6 +162,17 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `glm-5.2` | $0.84 | $2.64 |
 | `glm-5.3` | $0.84 | $2.64 |
 | `glm-5.3-flash` | $0.09 | $0.3 |
+
+### ByteDance
+
+4 models · live prices: [modapi.ai/pricing?search=bytedance](https://modapi.ai/pricing?search=bytedance&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `doubao-seed-2-0-pro-260215` | $0.4253 | $2.126 |
+| `doubao-seed-2-1-pro-260628` | $1.171 | $5.854 |
+| `doubao-seed-2-1-pro-260915` | $0.8064 | $4.032 |
+| `doubao-seed-2-1-turbo-260628` | $0.45 | $2.25 |
 
 ### MiniMax
 

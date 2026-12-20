@@ -277,20 +277,6 @@
   },
   {
    "vendor": "ByteDance",
-   "model": "doubao-seed-2-0-code-preview-260215",
-   "input": 0.4253,
-   "output": 2.126,
-   "updated": "2026-12-08"
-  },
-  {
-   "vendor": "ByteDance",
-   "model": "doubao-seed-2-0-lite-260215",
-   "input": 0.07974,
-   "output": 0.4784,
-   "updated": "2026-12-08"
-  },
-  {
-   "vendor": "ByteDance",
    "model": "doubao-seed-2-0-pro-260215",
    "input": 0.4253,
    "output": 2.126,
@@ -393,6 +379,13 @@
    "input": 0.45,
    "output": 2.25,
    "updated": "2026-12-10"
+  },
+  {
+   "vendor": "Google",
+   "model": "gemini-helium",
+   "input": 0.45,
+   "output": 2.25,
+   "updated": "2026-12-20"
   },
   {
    "vendor": "Hunyuan",
