@@ -21,7 +21,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 <!-- pricing:start -->
 ### OpenAI
 
-31 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+30 models · live prices: [modapi.ai/pricing?search=gpt](https://modapi.ai/pricing?search=gpt&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
@@ -42,8 +42,7 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `gpt-5.4-nano` | $0.06 | $0.375 |
 | `gpt-5.4-nano-2026-03-17` | $0.18 | $1.125 |
 | `gpt-5.4-pro` | $18 | $108 |
-| `gpt-5.5` | $1.5 | $9 |
-| `gpt-5.5-pro` | $27 | $162 |
+| `gpt-5.5` | $3 | $18 |
 | `gpt-5.6-luna` | $0.12 | $0.72 |
 | `gpt-5.6-sol` | $0.25 | $1.5 |
 | `gpt-5.6-terra` | $0.1 | $0.6 |
@@ -69,12 +68,12 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `qwen-plus-2025-12-01` | $0.24 | $0.72 |
 | `qwen-plus-character` | $0.3 | $0.84 |
 | `qwen3-vl-plus` | $0.12 | $0.96 |
-| `qwen3.5-122b-a10b` | $0.24 | $1.92 |
-| `qwen3.5-27b` | $0.18 | $1.44 |
-| `qwen3.5-35b-a3b` | $0.15 | $1.2 |
-| `qwen3.5-397b-a17b` | $0.36 | $2.16 |
-| `qwen3.5-plus` | $0.24 | $1.44 |
-| `qwen3.5-plus-2026-02-15` | $0.24 | $1.44 |
+| `qwen3.5-122b-a10b` | $0.36 | $2.88 |
+| `qwen3.5-27b` | $0.27 | $2.16 |
+| `qwen3.5-35b-a3b` | $0.225 | $1.8 |
+| `qwen3.5-397b-a17b` | $0.54 | $3.24 |
+| `qwen3.5-plus` | $0.36 | $2.16 |
+| `qwen3.5-plus-2026-02-15` | $0.36 | $2.16 |
 | `qwen3.6-27b` | $0.54 | $3.24 |
 | `qwen3.6-35b-a3b` | $0.2232 | $1.337 |
 | `qwen3.6-plus` | $0.45 | $2.7 |
@@ -98,14 +97,14 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `claude-fable-5-1` | $3 | $15 |
 | `claude-fable-5-2` | $2.4 | $12 |
 | `claude-haiku-4-5-20251001` | $0.15 | $0.75 |
-| `claude-haiku-5-5` | $0.015 | $0.075 |
-| `claude-opus-4-5-20251101` | $1 | $5 |
-| `claude-opus-4-6` | $1 | $5 |
+| `claude-haiku-5-5` | $0.03 | $0.15 |
+| `claude-opus-4-5-20251101` | $4.5 | $22.5 |
+| `claude-opus-4-6` | $0.75 | $3.75 |
 | `claude-opus-4-7` | $0.75 | $3.75 |
 | `claude-opus-4-8` | $0.5 | $2.5 |
 | `claude-opus-5` | $0.75 | $3.75 |
 | `claude-opus-5-5` | $0.4 | $2 |
-| `claude-sonnet-4-6` | $0.6 | $3 |
+| `claude-sonnet-4-6` | $0.45 | $2.25 |
 | `claude-sonnet-5` | $0.3 | $1.5 |
 | `claude-sonnet-5-5` | $0.2 | $1 |
 
@@ -138,6 +137,19 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `kimi-k3.1-pro` | $0.4 | $2 |
 | `kimi-k3.1-pro-highspeed` | $3.6 | $18 |
 
+### Zhipu (GLM)
+
+6 models · live prices: [modapi.ai/pricing?search=glm](https://modapi.ai/pricing?search=glm&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `glm-5` | $0.3544 | $1.595 |
+| `glm-5.1` | $0.7974 | $3.19 |
+| `glm-5.2` | $0.84 | $2.64 |
+| `glm-5.3` | $0.84 | $2.64 |
+| `glm-5.3-flash` | $0.09 | $0.3 |
+| `glm-5.4` | $1.26 | $3.96 |
+
 ### xAI
 
 6 models · live prices: [modapi.ai/pricing?search=grok](https://modapi.ai/pricing?search=grok&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
@@ -150,18 +162,6 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `grok-4.6` | $0.2 | $0.6 |
 | `grok-4.7` | $0.2 | $0.6 |
 | `grok-4.7-fast` | $0.4 | $1.2 |
-
-### Zhipu (GLM)
-
-5 models · live prices: [modapi.ai/pricing?search=glm](https://modapi.ai/pricing?search=glm&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `glm-5` | $0.3544 | $1.595 |
-| `glm-5.1` | $0.5316 | $2.126 |
-| `glm-5.2` | $0.84 | $2.64 |
-| `glm-5.3` | $0.84 | $2.64 |
-| `glm-5.3-flash` | $0.09 | $0.3 |
 
 ### ByteDance
 
