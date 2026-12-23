@@ -89,24 +89,26 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Anthropic
 
-14 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+16 models · live prices: [modapi.ai/pricing?search=claude](https://modapi.ai/pricing?search=claude&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
-| `claude-fable-5` | $3 | $15 |
-| `claude-fable-5-1` | $3 | $15 |
-| `claude-fable-5-2` | $2.4 | $12 |
+| `claude-fable-5` | $1.5 | $7.5 |
+| `claude-fable-5-1` | $1.5 | $7.5 |
+| `claude-fable-5-2` | $1.2 | $6 |
 | `claude-haiku-4-5-20251001` | $0.15 | $0.75 |
-| `claude-haiku-5-5` | $0.03 | $0.15 |
-| `claude-opus-4-5-20251101` | $4.5 | $22.5 |
+| `claude-haiku-5-5` | $0.015 | $0.075 |
+| `claude-opus-4-5-20251101` | $0.75 | $3.75 |
 | `claude-opus-4-6` | $0.75 | $3.75 |
 | `claude-opus-4-7` | $0.75 | $3.75 |
-| `claude-opus-4-8` | $0.5 | $2.5 |
+| `claude-opus-4-8` | $0.75 | $3.75 |
 | `claude-opus-5` | $0.75 | $3.75 |
-| `claude-opus-5-5` | $0.4 | $2 |
+| `claude-opus-5-5` | $0.6 | $3 |
+| `claude-opus-5-6` | $0.6 | $3 |
 | `claude-sonnet-4-6` | $0.45 | $2.25 |
 | `claude-sonnet-5` | $0.3 | $1.5 |
-| `claude-sonnet-5-5` | $0.2 | $1 |
+| `claude-sonnet-5-5` | $0.3 | $1.5 |
+| `claude-sonnet-5-6` | $0.3 | $1.5 |
 
 ### Google
 
@@ -120,9 +122,9 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `gemini-3.7-flash` | $0.1125 | $0.5625 |
 | `gemini-3.8-flash` | $0.1125 | $0.5625 |
 | `gemini-4-carbon` | $0.6 | $3 |
-| `gemini-4-hydrogen` | $0.225 | $1.125 |
-| `gemini-4-neon` | $0.45 | $2.25 |
-| `gemini-helium` | $0.45 | $2.25 |
+| `gemini-4-hydrogen` | $0.15 | $0.75 |
+| `gemini-4-neon` | $0.3 | $1.5 |
+| `gemini-helium` | $0.15 | $0.75 |
 
 ### Moonshot (Kimi)
 
@@ -158,9 +160,9 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 |---|---:|---:|
 | `grok-4` | $0.45 | $2.25 |
 | `grok-4.3` | $0.1875 | $0.375 |
-| `grok-4.5` | $0.2 | $0.6 |
+| `grok-4.5` | $0.1 | $0.3 |
 | `grok-4.6` | $0.2 | $0.6 |
-| `grok-4.7` | $0.2 | $0.6 |
+| `grok-4.7` | $0.1 | $0.3 |
 | `grok-4.7-fast` | $0.4 | $1.2 |
 
 ### ByteDance
