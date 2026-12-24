@@ -112,32 +112,18 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 
 ### Google
 
-9 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+8 models · live prices: [modapi.ai/pricing?search=gemini](https://modapi.ai/pricing?search=gemini&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
 
 | Model | Input $/1M | Output $/1M |
 |---|---:|---:|
 | `gemini-3-flash-preview` | $0.3 | $1.8 |
 | `gemini-3.5-flash-lite` | $0.18 | $1.5 |
-| `gemini-3.6-flash` | $0.1125 | $0.5625 |
 | `gemini-3.7-flash` | $0.1125 | $0.5625 |
 | `gemini-3.8-flash` | $0.1125 | $0.5625 |
 | `gemini-4-carbon` | $0.6 | $3 |
 | `gemini-4-hydrogen` | $0.15 | $0.75 |
 | `gemini-4-neon` | $0.3 | $1.5 |
 | `gemini-helium` | $0.15 | $0.75 |
-
-### Moonshot (Kimi)
-
-6 models · live prices: [modapi.ai/pricing?search=kimi](https://modapi.ai/pricing?search=kimi&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
-
-| Model | Input $/1M | Output $/1M |
-|---|---:|---:|
-| `kimi-k2.5` | $0.4078 | $2.141 |
-| `kimi-k2.6` | $0.57 | $2.4 |
-| `kimi-k2.7-code` | $0.57 | $2.4 |
-| `kimi-k3` | $1.8 | $9 |
-| `kimi-k3.1-pro` | $0.4 | $2 |
-| `kimi-k3.1-pro-highspeed` | $3.6 | $18 |
 
 ### Zhipu (GLM)
 
@@ -196,6 +182,16 @@ Official rates, minus one flat discount per channel group. Routing fee $0.00. Co
 | `deepseek-v3-1` | $0.4457 | $1.337 |
 | `deepseek-v4-pro` | $0.792 | $2.376 |
 | `deepseek-v4.1-flash` | $0.18 | $0.72 |
+
+### Moonshot (Kimi)
+
+3 models · live prices: [modapi.ai/pricing?search=kimi](https://modapi.ai/pricing?search=kimi&utm_source=github&utm_medium=referral&utm_campaign=offsite_seo)
+
+| Model | Input $/1M | Output $/1M |
+|---|---:|---:|
+| `kimi-k3` | $1.8 | $9 |
+| `kimi-k3.1-pro` | $0.4 | $2 |
+| `kimi-k3.1-pro-highspeed` | $3.6 | $18 |
 
 ### Xiaomi
 
